@@ -1,0 +1,18 @@
+{
+  "opus-mt-fr-en": {
+    "chrF++": 41.07,
+    "BERTScore_F1": 0.8886,
+    "COMET": 0.7315,
+    "COMET-QE": 0.6642,
+    "LLM-Judge": 46.6429,
+    "Weighted_Score": 0.6134
+  },
+  "small100": {
+    "chrF++": 22.72,
+    "BERTScore_F1": 0.8533,
+    "COMET": 0.6081,
+    "COMET-QE": 0.6208,
+    "LLM-Judge": 22.5714,
+    "Weighted_Score": 0.4761
+  }
+}
